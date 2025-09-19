@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Joker's Jewels",
+    "provider": "Pragmatic",
+    "thumbnail": "https://picsum.photos/seed/mock1/400/240"
+  },
+  {
+    "id": 2,
+    "title": "Pyramid King",
+    "provider": "Pragmatic",
+    "thumbnail": "https://picsum.photos/seed/mock2/400/240"
+  }
+]
